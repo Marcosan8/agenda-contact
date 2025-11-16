@@ -1,0 +1,14 @@
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\bin\Debug\net8.0\contac.exe
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\bin\Debug\net8.0\contac.deps.json
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\bin\Debug\net8.0\contac.runtimeconfig.json
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\bin\Debug\net8.0\contac.dll
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\bin\Debug\net8.0\contac.pdb
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\obj\Debug\net8.0\contac.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\obj\Debug\net8.0\contac.AssemblyInfoInputs.cache
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\obj\Debug\net8.0\contac.AssemblyInfo.cs
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\obj\Debug\net8.0\contac.csproj.CoreCompileInputs.cache
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\obj\Debug\net8.0\contac.dll
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\obj\Debug\net8.0\refint\contac.dll
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\obj\Debug\net8.0\contac.pdb
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\obj\Debug\net8.0\contac.genruntimeconfig.cache
+C:\Users\Admind\Downloads\PROGRAMACION II\contac\contac\obj\Debug\net8.0\ref\contac.dll
